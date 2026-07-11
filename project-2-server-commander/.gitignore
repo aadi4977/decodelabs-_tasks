@@ -1,0 +1,7 @@
+# Never commit your private SSH key!
+*.pem
+*.ppk
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0d1117;
+  color: #c9d1d9;
+  font-family: 'Courier New', Courier, monospace;
+  line-height: 1.6;
+}
+
+.topbar {
+  background: #161b22;
+  padding: 12px 20px;
+  border-bottom: 1px solid #30363d;
+  font-size: 14px;
+}
+
+.prompt {
+  color: #58a6ff;
+  margin-right: 8px;
+}
+
+.typed {
+  color: #7ee787;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #7ee787;
+}
+
+.subtitle {
+  color: #58a6ff;
+  margin-top: 8px;
+  font-size: 1.1rem;
+}
+
+.tagline {
+  color: #8b949e;
+  margin-top: 12px;
+  font-style: italic;
+}
+
+.terminal-box {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  overflow: hidden;
+}
+
+.terminal-header {
+  background: #21262d;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.terminal-title {
+  margin-left: 10px;
+  color: #8b949e;
+  font-size: 12px;
+}
+
+.terminal-body {
+  padding: 16px;
+  font-size: 14px;
+}
+
+.output {
+  color: #8b949e;
+  margin-bottom: 12px;
+}
+
+.success {
+  color: #7ee787;
+  font-weight: bold;
+}
+
+section h2 {
+  color: #58a6ff;
+  margin-bottom: 16px;
+  font-size: 1.3rem;
+}
+
+.about, .skills, .projects, .contact {
+  margin-bottom: 40px;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.skill-card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 14px;
+  font-size: 14px;
+  color: #c9d1d9;
+}
+
+.skill-card span {
+  display: block;
+  color: #7ee787;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.project-card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-left: 3px solid #58a6ff;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.project-card h3 {
+  color: #7ee787;
+  margin-bottom: 8px;
+}
+
+.contact a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #8b949e;
+  font-size: 12px;
+  border-top: 1px solid #30363d;
+}
